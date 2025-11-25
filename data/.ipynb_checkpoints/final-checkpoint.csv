@@ -1,0 +1,13 @@
+Date,Product_A,Product_B,Product_C,Product_D,Month,Total_Sales,Average_Sales,Month_over_Month_Growth,Quarter,Max_Sales_Product,Min_Sales_Product
+2025-01-01,50,78,58,39,January,225,56.25,,Q1,Product_B,Product_D
+2025-02-01,74,80,35,47,February,236,59.0,4.888888888888898,Q1,Product_B,Product_C
+2025-03-01,86,67,31,23,March,207,51.75,-12.288135593220339,Q1,Product_A,Product_D
+2025-04-01,54,68,34,36,April,192,48.0,-7.246376811594201,Q2,Product_B,Product_C
+2025-05-01,59,31,53,36,May,179,44.75,-6.7708333333333375,Q2,Product_A,Product_B
+2025-06-01,100,31,47,40,June,218,54.5,21.7877094972067,Q2,Product_A,Product_B
+2025-07-01,88,63,24,24,July,199,49.75,-8.715596330275233,Q3,Product_A,Product_C
+2025-08-01,93,44,37,47,August,221,55.25,11.05527638190955,Q3,Product_A,Product_C
+2025-09-01,70,34,39,41,September,184,46.0,-16.7420814479638,Q3,Product_A,Product_B
+2025-10-01,56,63,49,21,October,189,47.25,2.717391304347827,Q4,Product_B,Product_D
+2025-11-01,94,44,32,11,November,181,45.25,-4.232804232804233,Q4,Product_A,Product_D
+2025-12-01,72,79,57,43,December,251,62.75,38.67403314917126,Q4,Product_B,Product_D
